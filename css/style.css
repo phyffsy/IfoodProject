@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.cabecalho-ifood{
+    padding: 50px 180px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.cabecalho-ifood img{
+    height: 50px;
+}
+
+.ul-list{
+    display: flex;
+    list-style-type: none;
+    gap: 40px;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    
+}
+.secao-ifood1{
+    height: 50vh;
+    width: 100%;
+    background-color: rgba(247, 247, 247, 0.884);
+}
+
+.cadastro-login-ifood{
+    display: flex;
+    margin-left: 200px;
+}
+.cadastro-login-ifood{
+    color: red;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    gap: 30px;
+    align-items: center;
+}
+
+.botao-entrar-ifood{
+    border: none;
+    background-color: red;
+    color: white;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 10%;
+    box-shadow: 0 0 13px red;
+}
+
+.titulo-ifood{
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 50px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.titulo-ifood p{
+    color: rgb(175, 175, 175);
+}
+.quadrado-input{
+    height: 50px;
+    width: 40px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px 0 0 5px;
+    
+}
+
+.quadrado-input img{
+    height: 20px;
+}
+.Pesquisa-ifood{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.input-Endereço{
+    width: 600px;
+    border: none;
+    border-radius: 0px 15 15 0px;
+
+}
+.input-Endereço:focus{
+    outline: none;
+}
+
+.botao-Buscar{
+    margin-left: 30px;
+    color: rgb(255, 255, 255);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    gap: 30px;
+    align-items: center;
+    border: none;
+    background-color: red;
+    padding: 10px 40px;
+    border-radius: 5%;
+     box-shadow: 0 0 13px red;
+}
+.images{
+    display: flex;
+    justify-content: center;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+.imagem-1-ifood{
+    background-color: red;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.texto-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.imagem-1-ifood h1{
+    color: white;
+    
+}
+
+.image-arrow{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+}
+
+.image-arrow img{
+    height: 18px;
+}
+
+.img-card{
+    height: 140px;
+}
+.images2{
+    display: flex;
+    justify-content: center;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+.imagem-1-ifood2{
+    background-color: #A8C53F;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.texto-card2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.imagem-1-ifood2 h1{
+    color: white;
+}
+
+.image-arrow2{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    background-color: rgba(29, 94, 29, 0.541);
+    border: none;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 15px;
+}
+
+.image-arrow2 img{
+    height: 18px;
+}
+
+.img-card2{
+    height: 140px;
+}
+
+.position-cards{
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    top: 45%;
+    left: 30%;
+}
+
+.final-images-page{
+    margin-top: 250px;
+    display: flex;
+    margin-left: 27%;
+}
+
